@@ -1,0 +1,42 @@
+site_name: TOPAC IFC Estimator
+site_description: Documentación oficial del estimador de costos IFC (Fase 1, 2 y 3)
+site_author: Antigravity AI
+site_url: https://pedromanzanares14.github.io/doc_aca/
+repo_url: https://github.com/pedromanzanares14/doc_aca
+
+theme:
+  name: material
+  language: es
+  palette:
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: indigo
+      accent: deep orange
+      toggle:
+        icon: material/brightness-7
+        name: Cambiar a modo oscuro
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: indigo
+      accent: deep orange
+      toggle:
+        icon: material/brightness-4
+        name: Cambiar a modo claro
+  features:
+    - navigation.tabs
+    - navigation.sections
+    - navigation.top
+
+nav:
+  - Resumen del Proyecto: index.md
+  - Manual de Usuario: manual-usuario.md
+  - Manual Técnico: manual-tecnico.md
+
+markdown_extensions:
+  - admonition
+  - pymdownx.details
+  - pymdownx.superfences
+  - pymdownx.tabbed:
+      alternate_style: true
+  - attr_list
+  - md_in_html
